@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://www.himacyber.com/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.himacyber.com/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.himacyber.com/ar/" />
+  </url>
+  <url>
+    <loc>https://www.himacyber.com/ar/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.himacyber.com/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.himacyber.com/ar/" />
+  </url>
+  <url>
+    <loc>https://www.himacyber.com/ai-services/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.himacyber.com/ai-services/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.himacyber.com/ar/ai-services/" />
+  </url>
+  <url>
+    <loc>https://www.himacyber.com/ar/ai-services/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.himacyber.com/ai-services/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.himacyber.com/ar/ai-services/" />
+  </url>
+  <url>
+    <loc>https://www.himacyber.com/ai-services/seo-content/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.himacyber.com/ai-services/seo-content/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.himacyber.com/ar/ai-services/seo-content/" />
+  </url>
+  <url>
+    <loc>https://www.himacyber.com/ar/ai-services/seo-content/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.himacyber.com/ai-services/seo-content/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.himacyber.com/ar/ai-services/seo-content/" />
+  </url>
+  <url>
+    <loc>https://www.himacyber.com/how-we-work/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.himacyber.com/how-we-work/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.himacyber.com/ar/how-we-work/" />
+  </url>
+  <url>
+    <loc>https://www.himacyber.com/ar/how-we-work/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.himacyber.com/how-we-work/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.himacyber.com/ar/how-we-work/" />
+  </url>
+  <url>
+    <loc>https://www.himacyber.com/terms/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.himacyber.com/terms/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.himacyber.com/ar/terms/" />
+  </url>
+  <url>
+    <loc>https://www.himacyber.com/ar/terms/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.himacyber.com/terms/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.himacyber.com/ar/terms/" />
+  </url>
+  <url>
+    <loc>https://www.himacyber.com/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.himacyber.com/privacy/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.himacyber.com/ar/privacy/" />
+  </url>
+  <url>
+    <loc>https://www.himacyber.com/ar/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.himacyber.com/privacy/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.himacyber.com/ar/privacy/" />
+  </url>
+</urlset>
