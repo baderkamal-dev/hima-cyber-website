@@ -21,9 +21,15 @@
   var toggle = document.getElementById('navToggle');
   var links = document.getElementById('navLinks');
   if (toggle) {
-    toggle.addEventListener('click', function () { links.classList.toggle('open'); });
+    toggle.addEventListener('click', function () {
+      links.classList.toggle('open');
+      if (nav) nav.classList.toggle('menu-open', links.classList.contains('open'));
+    });
     links.querySelectorAll('a').forEach(function (a) {
-      a.addEventListener('click', function () { links.classList.remove('open'); });
+      a.addEventListener('click', function () {
+        links.classList.remove('open');
+        if (nav) nav.classList.remove('menu-open');
+      });
     });
   }
 
@@ -74,6 +80,15 @@
   /* ---- Contact form -> mailto:info@himacyber.com ---- */
   var form = document.getElementById('contactForm');
   if (form) {
+    var serviceSelect = document.getElementById('service');
+    var params = new URLSearchParams(window.location.search);
+    var requested = params.get('service');
+    if (serviceSelect && requested) {
+      var match = Array.prototype.find.call(serviceSelect.options, function (opt) {
+        return opt.value === requested || opt.textContent.trim() === requested;
+      });
+      if (match) serviceSelect.value = match.value || match.textContent;
+    }
     form.addEventListener('submit', function (e) {
       e.preventDefault();
       var v = function (id) { var el = document.getElementById(id); return el ? el.value.trim() : ''; };
